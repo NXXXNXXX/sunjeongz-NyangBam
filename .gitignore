@@ -1,0 +1,7 @@
+.venv/
+.qa/
+__pycache__/
+*.py[cod]
+build/
+dist/
+userdata/

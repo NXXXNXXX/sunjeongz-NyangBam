@@ -1,0 +1,17 @@
+[
+  {"id":"cuddle","title":"偷偷贴贴","rarity":"普通","weight":19,"cooldown":40,"seconds":4.8,"fps":5,"lines":[["urakbam","借你的肩膀靠一小会儿，可以嘛？"],["tonyangduck","嗯……只准一小会儿哦。"]]},
+  {"id":"hug","title":"今日的抱抱份额","rarity":"普通","weight":18,"cooldown":52,"seconds":4.9,"fps":5,"lines":[["urakbam","今天的抱抱份额还没有用完！"],["tonyangduck","那我给你补一个。"]]},
+  {"id":"shared_scarf","title":"共围一条围巾","rarity":"稀有","weight":10,"cooldown":100,"seconds":6.0,"fps":10,"lines":[["urakbam","这边留给你，靠过来一点就好啦。"],["tonyangduck","就分你一半哦……再靠近一点也行。"]]},
+  {"id":"kiss","title":"脸颊上轻轻啵一下","rarity":"稀有","weight":9,"cooldown":100,"seconds":4.8,"fps":5,"lines":[["tonyangduck","啵！不许偷偷看啦！"],["urakbam","等等，我还没反应过来呢……"]]},
+  {"id":"sleep","title":"一起盖被子","rarity":"普通","weight":12,"cooldown":86,"seconds":6.3,"fps":4,"lines":[["urakbam","被角给你留了一半。"],["tonyangduck","也给鸭鸭留一个小角。"]]},
+  {"id":"duck","title":"小黄鸭争夺赛","rarity":"稀有","weight":11,"cooldown":95,"seconds":5.0,"fps":6,"lines":[["tonyangduck","他又把我的小鸭拿走啦！"],["duck","嘎！我想自己选座位。"]]},
+  {"id":"tea","title":"先喝一口奶茶","rarity":"普通","weight":11,"cooldown":66,"seconds":5.1,"poses":["snack","milk_tea"],"lines":[["urakbam","这一口有我最喜欢的珍珠。"],["tonyangduck","那……我的小饼干分你半块。"]]},
+  {"id":"read","title":"翻到同一页","rarity":"普通","weight":12,"cooldown":72,"seconds":5.5,"poses":["study","study"],"lines":[["tonyangduck","你翻慢点，鸭鸭还在看。"],["urakbam","好。我用小蹄子替你压住这一页。"]]},
+  {"id":"flower","title":"把小花偷偷藏身后","rarity":"稀有","weight":8,"cooldown":100,"seconds":4.9,"poses":["flower","shy"],"lines":[["tonyangduck","这朵是路上捡的，刚好颜色像你。"],["urakbam","我会放到今天最好看的位置。"]]},
+  {"id":"music","title":"小屋的不插电演出","rarity":"稀有","weight":7,"cooldown":125,"seconds":5.1,"poses":["guitar","wag"],"lines":[["tonyangduck","等我数到三，你就帮我打拍子。"],["urakbam","一、二……哎，我已经摇起来啦。"]]},
+  {"id":"dance","title":"临时学会的双人舞","rarity":"稀有","weight":8,"cooldown":95,"seconds":4.7,"poses":["happy","jump"],"lines":[["urakbam","你的脚要往这边……哎，我自己先跳反啦！"],["tonyangduck","那我们就发明一个新的。"]]},
+  {"id":"snack","title":"三块饼干怎么分","rarity":"普通","weight":12,"cooldown":60,"seconds":5.1,"poses":["snack","look"],"lines":[["urakbam","你一块，我一块，还剩一块怎么办？"],["duck","嘎！我等你们算完很久了。"]]},
+  {"id":"taskbar","title":"并排坐在小屋门口","rarity":"普通","weight":11,"cooldown":80,"seconds":5.3,"poses":["sit","sit"],"lines":[["urakbam","从这个位置，刚好能等到你回家。"],["tonyangduck","谁等了？我只是替鸭鸭占位置。"]]},
+  {"id":"reconcile","title":"转过身就和好","rarity":"隐藏","unlock":5,"weight":5,"cooldown":155,"seconds":5.2,"poses":["roll_eyes","flower"],"lines":[["tonyangduck","哼，我数三下才转过去。"],["urakbam","我数到二了，小花已经举不住啦。"]]},
+  {"id":"encore","title":"小屋演唱会返场","rarity":"隐藏","unlock":8,"weight":4,"cooldown":185,"seconds":5.2,"poses":["guitar","cheer"],"lines":[["urakbam","散场以后，我还可以再听一首嘛？"],["tonyangduck","那你举着牌子，我只弹给小屋听。"]]}
+]

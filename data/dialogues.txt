@@ -1,0 +1,290 @@
+# UTF-8 · 语言|角色|场景|台词
+# zh / ko / en；tonyangduck / urakbam / duck / *。
+# 这些语录来自虚构的娃娃世界。
+zh|tonyangduck|daily|你终于来啦！等你好久噜～
+zh|tonyangduck|daily|我刚才一动都没动。动的是鸭鸭。
+zh|tonyangduck|daily|这边的桌角正正好，我先占一下。
+zh|tonyangduck|daily|耳朵竖着只是听风，才不是在等你说话。
+zh|tonyangduck|daily|今天的吉他调好了三根弦，剩下的等会儿再说。
+zh|tonyangduck|daily|你刚才笑了吗？我可是看见啦。
+zh|tonyangduck|daily|这只鸭子的眼神怎么越来越像我。
+zh|tonyangduck|daily|我今天把长耳朵洗得特别干净，要不要看。
+zh|tonyangduck|daily|我偷偷发明了一首只有两个音的歌。
+zh|tonyangduck|daily|鸭鸭刚刚打了个喷嚏，小得像一粒米。
+zh|tonyangduck|daily|要是坐累了，可以来借我的肩。只限今天。
+zh|tonyangduck|daily|如果你没看见我，我就躲在耳朵后面。
+zh|tonyangduck|daily|我给今天起了一个名字，叫做适合发呆。
+zh|tonyangduck|daily|偷偷告诉你，鹿角底下也是软的。
+zh|tonyangduck|daily|我没有在等摸头，只是刚好把头抬起来了。
+zh|tonyangduck|daily|别站起来呀，我刚找到一个能陪你的角度。
+zh|urakbam|daily|嘿嘿，猜猜我今天带了什么来！
+zh|urakbam|daily|今天也可以和你一起玩嘛？
+zh|urakbam|daily|我刚才跳了一下，发现这里好像有回声耶。
+zh|urakbam|daily|你看，我的鹿角上能不能挂一颗星星呀？
+zh|urakbam|daily|奶茶是温的，拿在蹄子里刚刚好。
+zh|urakbam|daily|我给小窗擦干净了，可以一起看晚霞。
+zh|urakbam|daily|我数到第五步的时候，自己把自己绊住啦。
+zh|urakbam|daily|我给你留了左边的位置，右边给鸭鸭。
+zh|urakbam|daily|今天的奶茶杯特别小，刚好能抱在怀里。
+zh|urakbam|daily|我想把这朵小花摆在能看见你的地方。
+zh|urakbam|daily|我刚把零食数了两遍，还是想分你最多的那份。
+zh|urakbam|daily|要不要听小蹄子走路的声音？啪嗒、啪嗒。
+zh|urakbam|daily|我刚发现，耳朵一起动的时候会痒。
+zh|urakbam|daily|今天的小屋适合慢一点，连奶茶都可以慢慢喝。
+zh|urakbam|daily|有人需要小鹿陪的话，我正好有空。
+zh|urakbam|daily|我在认真练习转圈。有人看着，就有点害羞。
+zh|*|daily|给你看我新学的打招呼方式！挥挥、挥挥。
+zh|*|daily|要不要跟我们在窗边坐一会儿？
+zh|*|daily|你忙你的，我坐在这里给你守住这一点安静。
+zh|*|daily|今天再给桌角起一个小名字吧。
+zh|*|daily|小屋刚刚安静了一秒，原来是两个人一起眨眼啦。
+zh|*|daily|想找我们的时候，桌角总有位置。
+zh|*|daily|玩累了就坐下呀，我往旁边挪一点。
+zh|*|daily|今天的好心情，我先替你攒在这里。
+zh|tonyangduck|focus|哼，我才没有特意来陪你学习呢。
+zh|tonyangduck|focus|学完之后可以陪我弹吉他嘛？
+zh|tonyangduck|focus|鸭鸭想出去玩，可是还要陪你学习！
+zh|tonyangduck|focus|我帮你盯着这一行，上一行我可不负责哦。
+zh|tonyangduck|focus|这一页可以慢慢看，我的吉他不会跑。
+zh|tonyangduck|focus|哼哼，偷偷把下一页的书签给你夹好了。
+zh|tonyangduck|focus|鸭鸭也翻到这一页了。它在看图。
+zh|tonyangduck|focus|一点点地写。写完我们就把笔轻轻放下。
+zh|tonyangduck|focus|我给你把空白页按平了，慢慢填吧。
+zh|urakbam|focus|阿爸叫我陪你一起学习啦！
+zh|urakbam|focus|好耶！我们一起加油吧～
+zh|urakbam|focus|我已经乖乖坐好啦，你也要加油哦！
+zh|urakbam|focus|我要抱着书和你坐在一起，可以让我靠近一点嘛？
+zh|urakbam|focus|写完这点，我就把举着的小牌子放下来。
+zh|urakbam|focus|翻页的声音好好听，我想再听一会儿。
+zh|urakbam|focus|我把鹿角收一收，就不会碰到你的书啦。
+zh|urakbam|focus|先做手上的这一小段。我就在旁边。
+zh|urakbam|focus|今天和你坐在一起，每一页都变好翻了。
+zh|*|focus|你负责学习，我们负责乖乖待在这里。
+zh|*|focus|先学完这一轮，我们再一起玩嘛。
+zh|*|focus|嘘……我们不可以吵到她哦。
+zh|*|focus|有些地方要多看两次，我们等你。
+zh|*|focus|要是写累了，给肩膀一点松开的时间哦。
+zh|*|focus|书替你摊开了，鸭鸭负责压住最翘的那一角。
+zh|tonyangduck|break|我去取吉他。你先把水喝了再听。
+zh|tonyangduck|break|都休息了，吉他总可以轻轻响两声吧？
+zh|tonyangduck|break|来看看鸭鸭，它刚发现自己也会跳一下。
+zh|tonyangduck|break|你忙好了？我和鹿已经等到奶茶不烫了。
+zh|tonyangduck|break|把手指伸开晃一下，我也跟着晃耳朵。
+zh|urakbam|break|要不要和我们一起喝奶茶呀？
+zh|urakbam|break|学完奖励自己一杯奶茶叭！
+zh|urakbam|break|不开心的话，就来摸摸我的小鹿角叭。
+zh|urakbam|break|起来走两小步叭。我也去找找我的小蹄子。
+zh|urakbam|break|先歇歇，奶茶还热着，我帮你拿一会儿。
+zh|urakbam|break|有没有想吃一点甜的？我带了一小块巧克力。
+zh|*|break|今天已经很努力啦，可以休息一下噜。
+zh|*|break|来喝口水。小鸭也端着自己的小杯子。
+zh|*|break|休息一下，我们一起看窗外。
+zh|*|break|让眼睛看向远一点的地方，近处交给我们。
+zh|*|break|慢慢走回来，下一轮还在原地等你。
+zh|*|break|我翻过来了，小屋也翻到休息这一页。
+zh|tonyangduck|reward|学完啦？那我把想给你的这首歌弹出来。
+zh|tonyangduck|reward|这么认真……等一下，我去拿好东西给你。
+zh|tonyangduck|reward|我数了三次，确认你可以休息一下了。
+zh|tonyangduck|reward|刚才我偷偷给你数了一个小掌声。
+zh|tonyangduck|reward|鸭鸭想送你一颗星，但它只够得着你的袖口。
+zh|urakbam|reward|好厉害！我要回去告诉阿爸！
+zh|urakbam|reward|我们偷偷把阿爸的照片带来啦！
+zh|urakbam|reward|快看，我的小牌子上写了一个大大的好。
+zh|urakbam|reward|这一轮写完的地方，我想给你贴一颗星。
+zh|urakbam|reward|我把小蹄子拍了三下，你听到了嘛？
+zh|*|reward|鸭鸭也说你今天很棒！
+zh|*|reward|我们两个商量好了，今天的奖励是双人小卡！
+zh|*|reward|好好伸个懒腰，今天这段专注完成啦。
+zh|*|reward|把这一轮收进小本子里，下次翻起来会很开心。
+zh|*|reward|这次的努力给小屋留下来啦。你可以安心歇一会儿。
+zh|tonyangduck|photo|小卡拿稳，鸭鸭要凑过来啦。
+zh|tonyangduck|photo|我挑了半天才选出这一张，要看仔细哦。
+zh|tonyangduck|photo|小心边角，我刚刚才把相框擦干净。
+zh|urakbam|photo|今天悄悄带了一张阿爸的照片～
+zh|urakbam|photo|嘿，我双手举得很稳，可以看久一点。
+zh|urakbam|photo|这张的小角落还有个我很喜欢的颜色。
+zh|*|photo|当当，给你看小屋今天的小卡！
+zh|*|photo|我借来了一个小相框，放这里刚刚好。
+zh|*|photo|拿住这边，照片会从我的指尖溜下去。
+zh|tonyangduck|call|嘘，我来学阿爸接电话。喂？有好好吃饭没有呀？
+zh|tonyangduck|call|铃铃——鸭鸭，响一次就好，别把自己吓着。
+zh|tonyangduck|call|喂，阿爸？嗯，我坐她旁边呢。很乖，真的。
+zh|tonyangduck|call|阿爸的那段我记得，要慢慢来，一页一页看。
+zh|tonyangduck|call|小剧场开场了。你接电话，我在旁边假装很忙。
+zh|tonyangduck|call|鸭鸭，你听筒拿反了……算啦，我帮你拿着。
+zh|tonyangduck|call|喂？我在呢。你说的我都听着，不急。
+zh|tonyangduck|call|刚才听得见吗？我再贴近一点，你也凑过来。
+zh|urakbam|call|我来演阿爸接电话啦。喂，你今天过得还好嘛？
+zh|urakbam|call|喂？我是小鹿。嗯嗯，我会在这里陪她。
+zh|urakbam|call|铃铃铃！你先说喂，我接着念下一句。
+zh|urakbam|call|阿爸问我们有没有休息，我替你说一会儿就去。
+zh|urakbam|call|刚才学阿爸讲话学得太像，我自己差点接着喊了声阿爸。
+zh|urakbam|call|你想听哪一段呀？我把手机放中间，一起听。
+zh|urakbam|call|这一段我最喜欢。说完晚安，还能再说一句明天见。
+zh|urakbam|call|啊，我的小蹄子按到啦。喂？我还在这里！
+zh|*|call|小剧场响铃啦。喂？我在你旁边呢。
+zh|*|call|这一通电话演完啦，还想听的话，下一幕见。
+zh|tonyangduck|pet|好吧，今天可以多摸一下。
+zh|tonyangduck|pet|长耳朵那边轻一点，痒。
+zh|tonyangduck|pet|够了够了……再来一下也行。
+zh|tonyangduck|pet|你手还挺暖的。我再待一会儿。
+zh|tonyangduck|pet|头顶有撮毛翘起来了，你帮我顺顺。
+zh|tonyangduck|pet|我耳朵自己竖起来的。你笑什么呀。
+zh|tonyangduck|pet|鸭鸭在偷看。我要排前面，你先摸我。
+zh|tonyangduck|pet|嗯……手先别挪，我正好靠着呢。
+zh|urakbam|pet|嘿嘿，再摸一下嘛～
+zh|urakbam|pet|摸到角啦！再往下就是软乎乎的耳朵。
+zh|urakbam|pet|顺着毛摸，我的耳朵会自己摇起来。
+zh|urakbam|pet|这样刚刚好，我都想闭上眼啦。
+zh|urakbam|pet|我可以把头再低一点，这样你摸着不累。
+zh|urakbam|pet|今天梳过毛啦，是不是比昨天更软？
+zh|urakbam|pet|你再摸摸另外一边，那只耳朵也等着呢。
+zh|urakbam|pet|我喜欢你这样摸，轻轻的。
+zh|*|pet|往这边一点。嗯，就是那里。
+zh|*|pet|被你摸得困啦。让我靠一小会儿。
+zh|tonyangduck|poke|哎哟，我的胡须都弯啦！
+zh|tonyangduck|poke|我都往左躲了，你怎么也往左呀。
+zh|tonyangduck|poke|偷袭？好，我记住你这根手指了。
+zh|tonyangduck|poke|就一下啊。两下的话，你得陪我玩。
+zh|tonyangduck|poke|别挨着鼻尖，真的会打喷嚏。
+zh|tonyangduck|poke|鸭鸭，你刚才看见没有？帮我作证。
+zh|tonyangduck|poke|别笑啦……你笑我也憋不住了。
+zh|tonyangduck|poke|下次先喊我一声。嗯，也可以不喊。
+zh|urakbam|poke|软不软呀？我自己都够不着这里。
+zh|urakbam|poke|欸？这边一下，另一边也给你戳一下。
+zh|urakbam|poke|等我也用小蹄子轻轻碰你一下。
+zh|urakbam|poke|我刚好鼓着脸呢，你一戳我就想笑。
+zh|urakbam|poke|咦，你是想叫我吗？我在听呀。
+zh|urakbam|poke|我低头给你看看，这儿是不是红了一点？
+zh|urakbam|poke|这回痒到耳朵了，你看它在抖！
+zh|urakbam|poke|手指伸过来，我碰碰就好。
+zh|*|poke|呀，我刚刚在发呆，被你逮到啦。
+zh|*|poke|我一下没忍住，你是不是也笑了？
+zh|tonyangduck|drag|呜哇！我飞起来啦！
+zh|tonyangduck|drag|等一下，鸭鸭也要一起走！
+zh|tonyangduck|drag|慢、慢一点，我长耳朵还没跟上。
+zh|tonyangduck|drag|我才没怕……你手别松啊。
+zh|tonyangduck|drag|哎哟，耳朵怕痒，抱我就好。
+zh|tonyangduck|drag|你要带我去哪？先说好，我只跟你走。
+zh|tonyangduck|drag|鸭鸭，收收脚，别乱蹬！
+zh|tonyangduck|drag|这次让我自己选地方嘛。我想坐得离你近一点。
+zh|urakbam|drag|哇，我的小蹄子全离地啦！
+zh|urakbam|drag|抱稳一点，我想低头看看下面。
+zh|urakbam|drag|从上面看桌角，原来这么小呀。
+zh|urakbam|drag|等一下，我的小蹄子还在空里划呢。
+zh|urakbam|drag|是要去那边吗？从这里已经能看见啦。
+zh|urakbam|drag|慢慢来，我连鹿角都不敢乱晃了。
+zh|urakbam|drag|你抱着我，我就能再看远一点。
+zh|urakbam|drag|我把耳朵抬起来一点，这样不会蹭到你吧？
+zh|*|drag|那边看着挺好，咱们过去瞧瞧？
+zh|*|drag|等等，让我先睁开眼看看。
+zh|tonyangduck|land|到了。鸭鸭，你可以松开我了。
+zh|tonyangduck|land|站稳啦。刚刚晃那一下，你没看见吧？
+zh|tonyangduck|land|挺稳的嘛……我说你的手。
+zh|tonyangduck|land|这个地方不错，一转头就能看到你。
+zh|tonyangduck|land|先坐会儿。下次可以再飞高一点点。
+zh|tonyangduck|land|脚踩到啦！哎，长耳朵上的风还没停。
+zh|tonyangduck|land|我先数数。一个我，一只鸭鸭，都到了。
+zh|tonyangduck|land|再抱一下就好。刚才那个算搬家。
+zh|urakbam|land|啪嗒，脚碰地啦。我可以先蹦一下吗？
+zh|urakbam|land|这里也很舒服耶，我想坐一坐。
+zh|urakbam|land|你放得好轻，我的小蹄子都没抖。
+zh|urakbam|land|是这里呀！刚刚从上面看，我就想过来啦。
+zh|urakbam|land|我站在这儿不用踮脚，也能看见你了。
+zh|urakbam|land|一、二……嗯，小蹄子都站稳啦。
+zh|urakbam|land|谢谢你，我鹿角上的风还没散完呢。
+zh|urakbam|land|那我就坐这儿啦。有事叫我，我一蹦就到。
+zh|*|land|轻轻落下来啦，谢谢你。
+zh|*|land|我在这儿歇一会儿，你也坐近一点嘛。
+zh|tonyangduck|greet|你来啦。今天轮到我先打招呼。
+zh|tonyangduck|greet|喂，小伙伴。我把鸭鸭也带来啦。
+zh|tonyangduck|greet|嗨。刚刚那声太小了？那我再说一遍。
+zh|tonyangduck|greet|你眼睛往这边。嘿，这下看见我了吧。
+zh|tonyangduck|greet|我先挥了手，你得挥回来。
+zh|tonyangduck|greet|回来得刚好。我给你留了一小段歌，待会儿弹。
+zh|tonyangduck|greet|长耳朵早就听见你啦。我现在才转头而已。
+zh|tonyangduck|greet|想你了。刚刚那句只准听一次哦。
+zh|urakbam|greet|嗨，我最喜欢的小伙伴来了呀。
+zh|urakbam|greet|给你挥挥手！咦，好像是挥小蹄子。
+zh|urakbam|greet|你回来啦，我把旁边的位置空出来。
+zh|urakbam|greet|见到你真好。我刚才正想找你呢。
+zh|urakbam|greet|我踮着脚挥，你有看清楚吗？我再挥一次。
+zh|urakbam|greet|过来坐呀。你想说话的话，我就听着。
+zh|urakbam|greet|我本来坐得好好的，你一来就想蹦一下。
+zh|urakbam|greet|今天也挨着坐吧，我把鹿角往这边偏偏。
+zh|*|greet|嘿，见到你啦。
+zh|*|greet|来击个掌，我这边已经举起来啦。
+zh|tonyangduck|treat|这块我吃啦。掰一小角给鸭鸭尝尝。
+zh|tonyangduck|treat|怎么会刚好是我想吃的口味。
+zh|tonyangduck|treat|听，咔嚓一下。你也试试看。
+zh|tonyangduck|treat|我先闻一闻……好吧，已经很想吃了。
+zh|tonyangduck|treat|你挑的零食我都敢试。这个能再来一口吗？
+zh|tonyangduck|treat|还热着呢，拿手心里暖一会儿再吃。
+zh|tonyangduck|treat|鸭鸭伸脖子伸半天了。你也给它闻一下嘛。
+zh|tonyangduck|treat|我说怎么这么香呢，原来是你拿来的。
+zh|urakbam|treat|我先尝最小的一口，然后咱们分着吃！
+zh|urakbam|treat|这个配一口奶茶应该好吃，我去端杯子。
+zh|urakbam|treat|哇，边上脆脆的，中间好软。
+zh|urakbam|treat|你先吃。我举得住，你慢慢咬。
+zh|urakbam|treat|咦，我刚刚咬出一个小月亮的形状了。
+zh|urakbam|treat|这口甜甜的。下次换我挑个好吃的送你。
+zh|urakbam|treat|我拿两只小蹄子捧着呢，碎渣不会掉的。
+zh|urakbam|treat|我记住这个味儿了。咱们下回还一起吃。
+zh|*|treat|谢谢！我去找个小盘子，咱们一人一半。
+zh|*|treat|你闻闻，好香呀。我们坐下来慢慢吃。
+zh|tonyangduck|flower|我举高一点，免得把花瓣碰掉。
+zh|tonyangduck|flower|我要夹进书里，下回翻到这一页还能看见。
+zh|tonyangduck|flower|这么好看的花，怎么舍得给我呀。
+zh|tonyangduck|flower|我先替它找个晒得到太阳的地方。
+zh|tonyangduck|flower|鸭鸭也想闻。你帮我把它托高一点。
+zh|tonyangduck|flower|我收好了。你可别反悔啊。
+zh|tonyangduck|flower|你看，这片花瓣的颜色有点像我的鼻尖。
+zh|tonyangduck|flower|还有一片软软的叶子呢。你当时也注意到了吗？
+zh|urakbam|flower|给我的嘛？我要摆在每天都看得见的地方。
+zh|urakbam|flower|花好轻，我可以捧着在小屋里走一圈。
+zh|urakbam|flower|好香呀，你是在哪儿找到它的？
+zh|urakbam|flower|我想把它放到窗边，早上一睁眼就看见。
+zh|urakbam|flower|这株小花是不是渴了？我去找一点水。
+zh|urakbam|flower|我用两只蹄子拿住啦。你再凑过来闻闻。
+zh|urakbam|flower|等我在路上遇见喜欢的花，也给你留一朵。
+zh|urakbam|flower|它的花瓣还卷着一点呢。过两天我们再一起看。
+zh|*|flower|这么软的小花，给我碰碰最外面那片就好。
+zh|*|flower|我去找个小杯子，正好给它当花瓶。
+zh|duck|duck|嘎！鸭鸭也想你啦！
+zh|duck|duck|嘎。我没有躲，你要从长耳朵旁边找。
+zh|duck|duck|我才是小屋最小的摇滚明星。
+zh|duck|duck|要是衣兜够大，可以给我住半天嘛？
+zh|duck|duck|我现在负责眨眼，等一下还负责嘎。
+zh|duck|duck|今天不当背包，今天要做你的队友。
+zh|duck|duck|你猜我有几只小脚？当然是鸭鸭的小秘密。
+zh|duck|duck|我站这么高，就是为了第一个看见你。
+zh|duck|duck|嘎，我也在挥翅膀呢。用力看就看得见。
+zh|duck|duck|给我留一点位置，我挨着你坐。
+ko|tonyangduck|daily|오래 기다렸잖아. 얼른 이쪽으로 와!
+ko|tonyangduck|daily|귀가 움직인 건 바람 때문이야.
+ko|urakbam|daily|오늘도 같이 놀아 줄래?
+ko|urakbam|daily|내가 옆자리를 따뜻하게 해 뒀어.
+ko|*|daily|여기 앉아. 우리랑 잠깐 쉬자.
+ko|*|daily|작은 오리도 네가 보고 싶었대!
+ko|*|focus|한 장씩 천천히 읽자. 우리가 옆에 있을게.
+ko|*|focus|책장을 넘길 때까지 조용히 기다릴게.
+ko|*|break|물 한 모금 마시고 다시 만나자!
+ko|*|break|밀크티가 따뜻할 때 같이 마실래?
+ko|*|greet|와 줘서 고마워, 내 친구!
+ko|*|pet|간지러워! 그래도 한 번 더 해 줘.
+ko|*|reward|다 했구나! 작은 박수를 보내 줄게.
+ko|*|photo|오늘은 이 사진을 보여 줄게!
+en|tonyangduck|daily|I wasn't waiting. The duck was.
+en|tonyangduck|daily|I know three guitar notes. Want to hear two of them?
+en|urakbam|daily|I kept the seat beside me warm for you.
+en|urakbam|daily|I found a flower that fits right in my hoof!
+en|*|daily|The cottage is cozy today. Come sit with us.
+en|*|daily|The little duck missed you, too!
+en|*|focus|One page at a time. We'll sit right here.
+en|*|focus|Keep going. I put a bookmark right where you need it.
+en|*|break|Can we get a little fresh air and come right back?
+en|*|break|There's enough milk tea for everyone.
+en|*|greet|Hey, my favorite cottage friend!
+en|*|pet|My ears are ticklish. Can you do that again?
+en|*|reward|You finished! The duck is clapping with both feet.
+en|*|photo|I brought you a little photo card.
